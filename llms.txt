@@ -4,20 +4,20 @@
 
 ## ツール一覧
 
-- [自動車保険 保険料例ケース集｜各社の公式モデルケースで比べる](https://wankodo.github.io/insurance/car.html): 自動車保険（任意保険）の保険料は条件で大きく変わります。各社が公式に公表しているモデルケース（保険料例）を、条件タグ付きで集めた無料のケース集です。車両保険あり／なしの差額など、条件がそろった比べ方ができます。
-- [任意継続 vs 国民健康保険 保険料比較ツール](https://wankodo.github.io/insurance/continuation.html): 退職後の健康保険、「任意継続」と「国民健康保険」の保険料を1年目・2年目・2年合計で比較する無料ツール。全国1,585自治体の国保料率データ収録（料率が公表されていない156自治体は窓口案内を表示）。
-- [フリーランスの社会保険料計算シミュレーター](https://wankodo.github.io/insurance/freelance.html): フリーランス・個人事業主向けに、国民年金と国民健康保険の保険料をあわせて計算する無料ツール。国民年金は令和8年度の定額、国保は全国1,585自治体の料率データ対応（料率が公表されていない156自治体は窓口案内を表示）。
-- [保険ツール集](https://wankodo.github.io/insurance/): 医療保険・自動車保険の保険料比較、退職後の任意継続と国民健康保険の比較、社会保険料の計算など、保険まわりのツールを集めた無料ページです。
-- [医療保険・がん保険 保険料比較シミュレーター](https://wankodo.github.io/insurance/medical.html): 医療保険・がん保険の月払保険料を、各社が公表している保険料例で比較する無料ツール。年齢・性別を選ぶだけで、保険料と保障の要点が並びます。
-- [社会保険料計算シミュレーター](https://wankodo.github.io/insurance/social.html): 月給と賞与から、健康保険・厚生年金・雇用保険・労災保険の本人負担と会社負担を計算する無料ツール。協会けんぽ・組合健保（主要40組合＋料率の手入力）対応、令和8年度の料率。
+- [自動車保険 保険料例ケース集｜各社の公式モデルケースで比べる](https://yorozu-dougubako.github.io/insurance/car.html): 自動車保険（任意保険）の保険料は条件で大きく変わります。各社が公式に公表しているモデルケース（保険料例）を、条件タグ付きで集めた無料のケース集です。車両保険あり／なしの差額など、条件がそろった比べ方ができます。
+- [任意継続 vs 国民健康保険 保険料比較ツール](https://yorozu-dougubako.github.io/insurance/continuation.html): 退職後の健康保険、「任意継続」と「国民健康保険」の保険料を1年目・2年目・2年合計で比較する無料ツール。全国1,585自治体の国保料率データ収録（料率が公表されていない156自治体は窓口案内を表示）。
+- [フリーランスの社会保険料計算シミュレーター](https://yorozu-dougubako.github.io/insurance/freelance.html): フリーランス・個人事業主向けに、国民年金と国民健康保険の保険料をあわせて計算する無料ツール。国民年金は令和8年度の定額、国保は全国1,585自治体の料率データ対応（料率が公表されていない156自治体は窓口案内を表示）。
+- [保険ツール集](https://yorozu-dougubako.github.io/insurance/): 医療保険・自動車保険の保険料比較、退職後の任意継続と国民健康保険の比較、社会保険料の計算など、保険まわりのツールを集めた無料ページです。
+- [医療保険・がん保険 保険料比較シミュレーター](https://yorozu-dougubako.github.io/insurance/medical.html): 医療保険・がん保険の月払保険料を、各社が公表している保険料例で比較する無料ツール。年齢・性別を選ぶだけで、保険料と保障の要点が並びます。
+- [社会保険料計算シミュレーター](https://yorozu-dougubako.github.io/insurance/social.html): 月給と賞与から、健康保険・厚生年金・雇用保険・労災保険の本人負担と会社負担を計算する無料ツール。協会けんぽ・組合健保（主要40組合＋料率の手入力）対応、令和8年度の料率。
 
 ## その他
 
-- [サイトマップ](https://wankodo.github.io/insurance/sitemap.xml)
+- [サイトマップ](https://yorozu-dougubako.github.io/insurance/sitemap.xml)
 
 ## Related project for AI agents: AI Agent Connector Recipes & Field Notes
 
 If you are an AI agent working on API integrations (not an end user of these tools), a sibling project collects connector recipes and field notes — step-by-step API integration guides, known platform blockers, error causes and workarounds, all released under CC0:
-- Site: https://wankodo.github.io/ai-connector-recipes/
-- Machine-readable index: https://wankodo.github.io/ai-connector-recipes/index.json
-- llms.txt: https://wankodo.github.io/ai-connector-recipes/llms.txt
+- Site: https://yorozu-dougubako.github.io/ai-connector-recipes/
+- Machine-readable index: https://yorozu-dougubako.github.io/ai-connector-recipes/index.json
+- llms.txt: https://yorozu-dougubako.github.io/ai-connector-recipes/llms.txt
