@@ -1,0 +1,25 @@
+{
+ "name": "任意継続 vs 国民健康保険 保険料比較ツール",
+ "short_name": "任意継続 vs 国民健康保険",
+ "lang": "ja",
+ "start_url": "./continuation.html",
+ "scope": "./",
+ "id": "./continuation.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
